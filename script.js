@@ -76,4 +76,58 @@
       if (e.key === 'Escape') setMenu(false);
     });
   }
+
+  /* ---- панель записи ---- */
+  var bk = document.getElementById('bk');
+  var bkOv = document.getElementById('bk-overlay');
+  var bkForm = document.getElementById('bk-form');
+  var bkDone = document.getElementById('bk-done');
+  var bkLastFocus = null;
+
+  function setBk(open) {
+    if (!bk || !bkOv) return;
+    bk.classList.toggle('is-open', open);
+    bkOv.classList.toggle('is-open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) {
+      bkLastFocus = document.activeElement;
+      var first = bk.querySelector('select, input, button');
+      if (first) setTimeout(function () { first.focus(); }, 350);
+    } else if (bkLastFocus && bkLastFocus.focus) {
+      bkLastFocus.focus();
+    }
+  }
+
+  document.querySelectorAll('[data-bk]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      setBk(true);
+    });
+  });
+
+  if (bk) {
+    var bkClose = document.getElementById('bk-close');
+    if (bkClose) bkClose.addEventListener('click', function () { setBk(false); });
+    if (bkOv) bkOv.addEventListener('click', function () { setBk(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && bk.classList.contains('is-open')) setBk(false);
+    });
+
+    if (bkForm) {
+      bkForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!bkForm.checkValidity()) { bkForm.reportValidity(); return; }
+        bkForm.hidden = true;
+        bkDone.hidden = false;
+      });
+    }
+    var again = document.getElementById('bk-again');
+    if (again) {
+      again.addEventListener('click', function () {
+        bkForm.reset();
+        bkForm.hidden = false;
+        bkDone.hidden = true;
+      });
+    }
+  }
 })();

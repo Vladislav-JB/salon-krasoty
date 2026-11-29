@@ -116,7 +116,7 @@
   <!-- 2 · печатающаяся строка и запись -->
   <section class="cover">
     <h1 class="cover__typed"><span id="typed">Салон красоты «Румянец» — это место, в котором рады каждому гостю.</span><span class="caret" aria-hidden="true"></span></h1>
-    <a class="btn" href="tel:+79000000000">Записаться онлайн</a>
+    <a class="btn" href="tel:+79000000000" data-bk>Записаться онлайн</a>
   </section>
 
   <!-- 3 · фото-полоса -->
@@ -258,7 +258,7 @@
 
   <!-- 7 · финальная запись -->
   <section class="cta" id="zapis">
-    <a class="btn btn--lg" href="tel:+79000000000">Записаться онлайн</a>
+    <a class="btn btn--lg" href="tel:+79000000000" data-bk>Записаться онлайн</a>
   </section>
 
 </main>
@@ -293,7 +293,69 @@
   </div>
 </footer>
 
-<a class="float-btn" href="#zapis">Записаться</a>
+<!-- панель записи (по образцу виджета на оригинале) -->
+<div class="bk-overlay" id="bk-overlay"></div>
+<section class="bk" id="bk" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+  <button class="bk__close" id="bk-close" type="button" aria-label="Закрыть панель записи">×</button>
+  <div class="bk__inner">
+    <h2 id="bk-title">Онлайн-запись</h2>
+    <p class="bk__sub">Выберите услугу и удобное время — мы подтвердим запись</p>
+
+    <form class="bk__form" id="bk-form" novalidate>
+      <label class="bk__field">
+        <span>Услуга</span>
+        <select name="service" required>
+          <option value="">Выберите услугу</option>
+          <option>Маникюр с покрытием</option>
+          <option>Педикюр с покрытием</option>
+          <option>Стрижка и укладка</option>
+          <option>Окрашивание</option>
+          <option>Макияж</option>
+        </select>
+      </label>
+      <label class="bk__field">
+        <span>Мастер</span>
+        <select name="master">
+          <option>Любой свободный мастер</option>
+          <option>Анна</option>
+          <option>Марина</option>
+          <option>Ольга</option>
+        </select>
+      </label>
+      <div class="bk__row">
+        <label class="bk__field">
+          <span>Дата</span>
+          <input type="date" name="date" required>
+        </label>
+        <label class="bk__field">
+          <span>Время</span>
+          <select name="time" required>
+            <option value="">—</option>
+            <option>10:00</option>
+            <option>12:30</option>
+            <option>15:00</option>
+            <option>17:30</option>
+            <option>19:00</option>
+          </select>
+        </label>
+      </div>
+      <label class="bk__field">
+        <span>Телефон</span>
+        <input type="tel" name="phone" placeholder="+7 (900) 000-00-00" required>
+      </label>
+      <button class="btn bk__submit" type="submit">Записаться</button>
+      <p class="bk__note">Демо-форма: заявка никуда не отправляется.</p>
+    </form>
+
+    <div class="bk__done" id="bk-done" hidden>
+      <p class="bk__done-title">Заявка принята!</p>
+      <p>Мы перезвоним в течение 15 минут и подтвердим время. Это демо — данные не сохраняются.</p>
+      <button class="btn" type="button" id="bk-again">Записаться ещё</button>
+    </div>
+  </div>
+</section>
+
+<a class="float-btn" href="#zapis" data-bk aria-label="Записаться онлайн"><span>Записаться</span></a>
 
 <script src="script.js"></script>
 </body>
