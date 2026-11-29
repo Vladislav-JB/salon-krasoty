@@ -2,9 +2,10 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Румянец · салон красоты: запись без ожидания, цена до начала</title>
 <meta name="description" content="Салон красоты «Румянец»: маникюр с покрытием от 2 800 ₽, окрашивание от 4 500 ₽, коррекция бровей 1 700 ₽, чистка лица от 2 800 ₽. Запись без ожидания, цена известна до приёма, 14 дней гарантии на покрытие.">
+<meta name="theme-color" content="#ebded6">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Румянец">
@@ -15,598 +16,285 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 901px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@1,700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%239b2d55%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276.5%27 fill=%27none%27 stroke=%27%23fff7f5%27 stroke-width=%272%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%272%27 fill=%27%23fff7f5%27/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23ebded6%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276.5%27 fill=%27none%27 stroke=%27%239b2d55%27 stroke-width=%272%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%272%27 fill=%27%239b2d55%27/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Румянец","description":"Салон красоты: маникюр, окрашивание, брови, чистка лица. Запись без ожидания, цена до приёма, 14 дней гарантии на покрытие.","url":"https://web-atelie.ru/salon-krasoty","image":"https://web-atelie.ru/salon-krasoty/assets/og.jpg","telephone":"+7 (900) 000-00-00","openingHours":"пн–вс 9:00–21:00","address":{"@type":"PostalAddress","streetAddress":"ул. Тихая, 12","addressCountry":"RU"},"priceRange":"от 1 700 ₽"}
 </script>
-<link rel="stylesheet" href="vibe.css">
-<style>
-  html, body { background: var(--page-bg); }
-  .v-page .v-display { font-weight: var(--v-display-weight); }
-  .v-page .v-display--xl { line-height: 1; }
-  .v-page .v-lede { font-weight: 400; line-height: 1.5; }
-  .v-page .v-label { font-weight: 600; }
-  .v-page .v-btn { font-size: var(--v-t-base); font-weight: 600; }
-  .v-page [id] { scroll-margin-top: 5rem; }
-  .v-page .v-display, .poka__rows h3, .price__rows h3, .vz__rep h3, .trust__facts strong, .card-note__title { letter-spacing: var(--v-track-tight); }
-
-  /* ---- шапка -------------------------------------------------------------------- */
-  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
-    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
-    background: linear-gradient(to bottom, rgb(var(--canvas-rgb) / .85), rgb(var(--canvas-rgb) / 0));
-    transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
-  .bar.is-scrolled { background: rgb(var(--canvas-rgb) / .9); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
-  .bar__mark { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-lg); text-decoration: none;
-    display: inline-flex; align-items: center; gap: .45em; min-height: 44px; white-space: nowrap; }
-  .bar__mark i { width: .62em; height: .62em; border-radius: var(--mark-radius, 3px); background: var(--v-accent); display: inline-block; }
-  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
-  .bar__tel { text-decoration: none; font-weight: 500; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
-  @media (max-width: 700px) {
-    .bar__tel { display: none; }
-    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .95rem; }
-    .bar__mark { font-size: 1.2rem; }
-  }
-  @media (max-width: 860px) { .bar.is-scrolled { background: rgb(var(--canvas-rgb) / .95); } }
-
-  /* ---- 1 · первый экран ------------------------------------------------------------ */
-  .hero__back img { position: absolute; max-width: none; width: 112%; height: 112%; left: -6%; top: -6%; object-fit: cover; object-position: var(--hero-pos, 50% 50%); }
-  .hero__scrim { position: absolute; inset: 0; z-index: 2; pointer-events: none;
-    background: linear-gradient(var(--scrim-dir, to right), rgb(var(--canvas-rgb) / .94) 0%, rgb(var(--canvas-rgb) / .7) 36%, rgb(var(--canvas-rgb) / .15) 64%, transparent 78%); }
-  .hero__floor { position: absolute; inset: auto 0 0 0; height: 22%; z-index: 2; pointer-events: none;
-    background: linear-gradient(to top, var(--v-canvas) 0%, rgb(var(--canvas-rgb) / .5) 45%, transparent 100%); }
-  .hero__copy { bottom: clamp(4.5rem, 13vh, 8.5rem); width: min(42rem, 50vw); }
-  .hero--left .hero__copy { left: var(--v-gutter); }
-  .hero--right .hero__copy { right: var(--v-gutter); }
-  .hero--right { --scrim-dir: to left; }
-  .hero__label { display: block; margin-bottom: var(--v-4); color: var(--v-accent); }
-  .hero__copy .v-display { font-size: clamp(2.5rem, 1.2rem + 3.2vw, 4.4rem); }
-  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 38ch; }
-  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
-  .hero__tel { text-decoration: none; color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
-  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-  /* слой с печатью поднимаем над затемнением фото: у .v-layer свой контекст наложения, z-index печати внутри него не помогает */
-  .v-layer:has(> .hero__seal) { z-index: 3; }
-  .hero__seal { position: absolute; z-index: 3; top: clamp(6rem, 14vh, 9rem); width: 8.5rem; aspect-ratio: 1; border-radius: 50%;
-    display: grid; place-content: center; text-align: center; gap: .15rem; color: var(--v-accent); background: rgb(var(--surface-rgb) / .78);
-    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: inset 0 0 0 1.5px var(--v-accent), var(--v-e1); transform: rotate(-8deg); }
-  .hero--left .hero__seal { right: clamp(2rem, 8vw, 9rem); }
-  .hero--right .hero__seal { left: clamp(2rem, 8vw, 9rem); }
-  .hero__seal b { font-family: var(--v-font-display); font-size: 2.4rem; line-height: .9; font-weight: var(--v-display-weight); }
-  .hero__seal span { padding-inline: .7rem; font-size: .7rem; letter-spacing: var(--v-track-wide); text-transform: uppercase; font-weight: 600; line-height: 1.3; }
-  @media (max-height: 760px) and (min-width: 861px) { .hero__copy .v-display { font-size: var(--v-t-2xl); } .hero__copy { bottom: clamp(3rem, 9vh, 5rem); } }
-  @media (max-width: 860px) {
-    .hero__back img { object-position: var(--hero-pos-m, 50% 30%); }
-    .hero__scrim { background: linear-gradient(to top, rgb(var(--canvas-rgb) / .97) 0%, rgb(var(--canvas-rgb) / .9) 44%, rgb(var(--canvas-rgb) / .25) 64%, transparent 78%); }
-    .hero__floor { height: 10%; }
-    .hero__copy, .hero--left .hero__copy, .hero--right .hero__copy { left: var(--v-gutter); right: var(--v-gutter); width: auto; bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
-    .hero__copy .v-display { font-size: var(--v-t-2xl); }
-    .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); }
-    .hero__cta { margin-top: var(--v-4); }
-    .hero__seal, .hero--left .hero__seal, .hero--right .hero__seal { left: auto; right: var(--v-gutter); top: 5.5rem; width: 6.5rem; }
-    .hero__seal b { font-size: 1.9rem; }
-    .hero__seal span { font-size: .6rem; }
-  }
-
-  /* ---- 2 · цена бездействия ---------------------------------------------------------- */
-  .poka__head { max-width: 56rem; margin-bottom: var(--v-7); }
-  .poka__head .v-body { margin-top: var(--v-4); }
-  .poka__rows li { display: grid; grid-template-columns: minmax(14rem, .8fr) 1.6fr; gap: var(--v-2) var(--v-8); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
-  .poka__rows li:last-child { border-bottom: 1px solid var(--v-hair); }
-  .poka__rows h3 { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.1; }
-  .poka__rows p { color: var(--v-ink-soft); max-width: 58ch; text-wrap: pretty; }
-  .turn { margin-top: var(--v-7); display: grid; grid-template-columns: minmax(14rem, .8fr) 1.6fr; gap: var(--v-2) var(--v-8); align-items: start;
-    padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1), var(--v-edge); }
-  .turn .v-label { color: var(--v-accent); padding-top: .5em; }
-  .turn__text { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.25; text-wrap: pretty; max-width: 34ch; }
-  @media (max-width: 860px) {
-    .poka__rows li, .turn { grid-template-columns: 1fr; gap: var(--v-2); }
-    .poka__rows h3 { font-size: var(--v-t-lg); }
-    .turn { padding: var(--v-5); }
-    .turn__text { font-size: var(--v-t-lg); }
-  }
-
-  /* ---- 3 · фирменный ход 1: процесс по таймеру --------------------------------------- */
-  .vz { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: var(--v-8); height: 100%;
-    padding: clamp(4.5rem, 12vh, 7rem) var(--v-gutter) clamp(2.5rem, 7vh, 4.5rem); }
-  .vz__head { grid-column: 1; max-width: 34rem; }
-  .vz__head .v-label { display: block; margin-bottom: var(--v-3); color: var(--v-accent); }
-  /* шаги лежат в одной ячейке сетки: блок по высоте равен самому длинному шагу и не наезжает на кнопку */
-  .vz__rep { grid-column: 1; grid-row: 2; display: grid; align-self: center; align-items: start; padding-block: var(--v-4); }
-  .vz__rep > div { grid-area: 1 / 1; max-width: 32rem; }
-  .vz__step { display: inline-flex; align-items: center; gap: .55em; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-accent); font-weight: 600; margin-bottom: var(--v-3); }
-  .vz__step i { font-style: normal; font-variant-numeric: tabular-nums; color: var(--v-ink-soft); }
-  .vz__rep h3 { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-2xl); line-height: 1.04; text-wrap: balance; margin-bottom: var(--v-3); }
-  .vz__rep p { color: var(--v-ink-soft); max-width: 44ch; text-wrap: pretty; }
-  .vz__rep p b { color: var(--v-ink); font-weight: 600; }
-  .vz__after { grid-column: 1; grid-row: 3; display: flex; align-items: center; gap: var(--v-5); flex-wrap: wrap; }
-  .vz__hint { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 32ch; }
-  .vz__fig { grid-column: 2; grid-row: 1 / -1; position: relative; align-self: center; margin: 0; }
-  .vz__photo { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: var(--v-e2), var(--v-edge); }
-  .vz__photo img { width: 100%; height: 100%; object-fit: cover; }
-  /* таймер: дуга растёт с прогрессом акта, число считает CSS */
-  @property --vz-n { syntax: "<integer>"; inherits: true; initial-value: 0; }
-  .timer { --p: var(--v-p, 0); --vz-n: calc(var(--p) * var(--timer-max, 90)); position: absolute; left: clamp(-3rem, -4vw, -1.5rem); bottom: -2.5rem; width: clamp(9rem, 14vw, 12rem); aspect-ratio: 1; border-radius: 50%;
-    background: conic-gradient(var(--v-accent) calc(var(--p) * 360deg), var(--v-hair-strong) 0); box-shadow: var(--v-e2); display: grid; place-items: center; }
-  .timer::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--v-surface); }
-  .timer__in { position: relative; display: grid; justify-items: center; line-height: 1; }
-  .timer__num { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: clamp(2.2rem, 1.5rem + 1.5vw, 3.2rem); font-variant-numeric: tabular-nums; color: var(--v-ink); counter-reset: vzn var(--vz-n); }
-  .timer__num::before { content: counter(vzn); }
-  .timer__unit { margin-top: .35rem; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); font-weight: 600; }
-  .vz__legend { margin-top: var(--v-4); padding-left: clamp(7rem, 11vw, 9.5rem); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
-  @media (max-width: 1100px) { .vz { column-gap: var(--v-6); } .vz__rep h3 { font-size: var(--v-t-xl); } }
-  /* невысокий ноутбук: всё должно уместиться в один экран закреплённой сцены */
-  @media (max-height: 820px) and (min-width: 861px) {
-    .vz { padding-top: 4.25rem; padding-bottom: 1.5rem; }
-    .vz__head .v-label { margin-bottom: var(--v-2); }
-    .vz__head .v-display { font-size: var(--v-t-xl); }
-    .vz__rep { padding-block: var(--v-2); }
-    .vz__rep h3 { font-size: var(--v-t-xl); margin-bottom: var(--v-2); }
-    .vz__photo { aspect-ratio: 3 / 2; }
-    .timer { bottom: -1rem; width: clamp(8rem, 12vw, 10rem); }
-    .vz__legend { display: none; }
-  }
-  @media (max-width: 860px) {
-    .vz { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr auto; row-gap: var(--v-4); padding: clamp(4.5rem, 11vh, 6rem) var(--v-gutter) clamp(1.5rem, 5vh, 3rem); }
-    .vz__head { max-width: none; }
-    .vz__head .v-label { display: none; }
-    .vz__head .v-display { font-size: var(--v-t-xl); }
-    .vz__fig { grid-column: 1; grid-row: 2; width: min(100%, 34rem); }
-    .vz__photo { aspect-ratio: 16 / 9; }
-    .timer { left: auto; right: .75rem; bottom: -1.75rem; width: 6.5rem; }
-    .timer::before { inset: 5px; }
-    .timer__num { font-size: 1.8rem; }
-    .timer__unit { font-size: .68rem; margin-top: .2rem; }
-    .vz__legend { display: none; }
-    .vz__rep { grid-row: 3; align-self: start; margin-top: var(--v-4); padding-block: 0; }
-    .vz__rep h3 { font-size: var(--v-t-lg); margin-bottom: var(--v-2); }
-    .vz__rep p { font-size: .95rem; }
-    .vz__after { grid-row: 4; }
-    .vz__hint { display: none; }
-  }
-  @media (max-width: 600px) and (max-height: 760px) { .vz__photo { aspect-ratio: 2 / 1; } .vz__after { display: none; } }
-
-  /* ---- 4 · цены -------------------------------------------------------------------------- */
-  .price { display: grid; grid-template-columns: .8fr 1.4fr; gap: var(--v-9); align-items: start; }
-  .price__head .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
-  .price__fig { margin: var(--v-7) 0 0; border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 3 / 4; max-width: 22rem; box-shadow: var(--v-e2), var(--v-edge); }
-  .price__fig img { width: 100%; height: 100%; object-fit: cover; }
-  .price__rows li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-1) var(--v-6); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
-  .price__rows li:last-child { border-bottom: 1px solid var(--v-hair); }
-  .price__rows h3 { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.1; }
-  .price__rows p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 46ch; }
-  .price__rows .sum { grid-column: 2; grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.1; color: var(--v-accent); text-align: right; white-space: nowrap; }
-  .price__rows .sum small { display: block; font-family: var(--v-font-text); font-weight: 600; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); margin-top: .35em; }
-  .price__terms { margin-top: var(--v-6); display: grid; gap: var(--v-3); }
-  .price__terms li { display: grid; grid-template-columns: 11rem 1fr; gap: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  .price__terms b { color: var(--v-ink); font-weight: 600; }
-  .price > * { min-width: 0; }
-  @media (max-width: 1000px) {
-    .price { grid-template-columns: 1fr; gap: var(--v-6); }
-    .price__fig { display: none; }
-    .price__rows li { grid-template-columns: 1fr; }
-    .price__rows .sum { grid-column: 1; grid-row: auto; text-align: left; white-space: normal; margin-top: var(--v-2); }
-    .price__terms li { grid-template-columns: 1fr; gap: var(--v-1); }
-  }
-
-  /* ---- 5 · фирменный ход 2: лента работ ------------------------------------------------ */
-  .works { display: grid; grid-template-rows: auto 1fr; height: 100%; padding: clamp(4.5rem, 11vh, 6.5rem) 0 clamp(2rem, 6vh, 4rem); }
-  .works__head { padding: 0 var(--v-gutter); display: flex; flex-wrap: wrap; gap: var(--v-3) var(--v-8); align-items: end; justify-content: space-between; margin-bottom: var(--v-6); }
-  .works__head .v-label { display: block; margin-bottom: var(--v-3); color: var(--v-accent); }
-  .works__head p { color: var(--v-ink-soft); max-width: 40ch; font-size: var(--v-t-sm); }
-  .works__track { align-self: center; padding: 0 var(--v-gutter); }
-  .work { flex: 0 0 auto; width: clamp(15rem, 24vw, 21rem); margin: 0; }
-  .work__img { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 3 / 4; box-shadow: var(--v-e1), var(--v-edge); background: var(--v-surface); }
-  .work__img img { width: 100%; height: 100%; object-fit: cover; }
-  .work figcaption { margin-top: var(--v-3); display: flex; justify-content: space-between; gap: var(--v-3); font-size: var(--v-t-sm); }
-  .work figcaption b { font-weight: 600; }
-  .work figcaption span { color: var(--v-ink-soft); white-space: nowrap; }
-  .work--note { width: clamp(16rem, 26vw, 23rem); }
-  .card-note { aspect-ratio: 3 / 4; border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1), var(--v-edge); padding: var(--v-6) var(--v-5);
-    display: grid; grid-template-rows: auto 1fr auto; gap: var(--v-4); }
-  .card-note__title { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.1; }
-  .card-note__list { display: grid; align-content: center; gap: var(--v-2); font-size: var(--v-t-sm); }
-  .card-note__list li { display: flex; justify-content: space-between; gap: var(--v-3); padding-bottom: var(--v-2); border-bottom: 1px dashed var(--v-hair-strong); }
-  .card-note__list li span { color: var(--v-ink-soft); }
-  .card-note__list li b { font-weight: 600; white-space: nowrap; }
-  .card-note__dots { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; align-content: center; }
-  .card-note__dots i { aspect-ratio: 1; border-radius: 8px; background: var(--c); box-shadow: inset 0 -3px 0 rgb(0 0 0 / .1), inset 0 2px 3px rgb(255 255 255 / .3); }
-  .card-note__note { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  @media (max-width: 860px) {
-    .works__head .v-label { display: none; }
-    .works__head .v-display { font-size: var(--v-t-xl); }
-    .work, .work--note { width: min(70vw, 17rem); }
-  }
-
-  /* ---- 6 · доверие: контрастный блок --------------------------------------------------- */
-  .trust { background: var(--trust-bg); color: var(--trust-ink); border-radius: calc(var(--v-radius) + 6px); overflow: hidden;
-    display: grid; grid-template-columns: .85fr 1.15fr; gap: var(--v-8); align-items: center; padding: clamp(1.5rem, 4vw, 3.5rem); }
-  .trust__fig { position: relative; margin: 0; border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 3 / 4; }
-  .trust__fig img { width: 100%; height: 100%; object-fit: cover; }
-  .trust .v-label { color: var(--trust-accent); display: block; margin-bottom: var(--v-3); }
-  .trust__facts { margin-top: var(--v-6); }
-  .trust__facts li { padding: var(--v-4) 0; border-top: 1px solid var(--trust-hair); display: grid; grid-template-columns: 8rem 1fr; gap: var(--v-4); align-items: baseline; }
-  .trust__facts li:last-child { border-bottom: 1px solid var(--trust-hair); }
-  .trust__facts strong { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1; color: var(--trust-ink); }
-  .trust__facts span { color: var(--trust-soft); font-size: var(--v-t-sm); max-width: 48ch; }
-  .trust__facts span b { color: var(--trust-ink); font-weight: 600; }
-  .trust__hint { margin-top: var(--v-5); font-size: var(--v-t-sm); color: var(--trust-soft); max-width: 50ch; }
-  @media (max-width: 860px) {
-    .trust { grid-template-columns: 1fr; gap: var(--v-6); }
-    .trust__fig { aspect-ratio: 16 / 10; }
-    .trust__facts li { grid-template-columns: 1fr; gap: var(--v-1); }
-  }
-
-  /* ---- 7 · отзывы ----------------------------------------------------------------------- */
-  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
-  .reviews__rating { display: flex; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); flex-wrap: wrap; }
-  .reviews__rating a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
-  .reviews__num { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-2xl); line-height: 1; color: var(--v-accent); }
-  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
-    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
-  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
-  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
-  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
-  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); line-height: 1.3; }
-  .reviews__text { text-wrap: pretty; }
-  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
-  .reviews__fact { margin-top: var(--v-7); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
-  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } }
-
-  /* ---- 8 · действие ----------------------------------------------------------------------- */
-  .close { min-height: 86svh; display: grid; grid-template-rows: 1fr auto; padding: clamp(6rem, 14vh, 9rem) var(--v-gutter) 2.5rem;
-    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), rgb(var(--accent-rgb) / .1), transparent 60%); }
-  .close__inner { align-self: center; display: grid; grid-template-columns: 1.25fr .75fr; gap: var(--v-9); align-items: start; padding-bottom: var(--v-9); }
-  .close__inner .v-display { margin-bottom: var(--v-5); }
-  .close__inner .v-lede { max-width: 40ch; }
-  .close__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
-  .close__tel { font-family: var(--v-font-display); font-weight: var(--v-display-weight); font-size: var(--v-t-xl); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--v-ink); }
-  .close__hint { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 44ch; }
-  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); padding-top: var(--v-2); }
-  .close__meta b { color: var(--v-ink); font-weight: 600; display: block; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; margin-bottom: .2em; }
-  .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-6) 0 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
-  .foot a { color: inherit; }
-  @media (max-width: 860px) {
-    .close { min-height: 0; padding: clamp(5rem, 12vh, 7rem) var(--v-gutter) calc(2.5rem + env(safe-area-inset-bottom)); }
-    .close__inner { grid-template-columns: 1fr; gap: var(--v-7); padding-bottom: var(--v-8); }
-    .close__tel { font-size: var(--v-t-lg); }
-    .foot__more { display: none; }
-  }
-  /* телефон: текст не мельче 15 px */
-  @media (max-width: 860px) {
-    .hero__tel, .poka__rows p, .vz__rep p, .price__rows p, .price__terms li, .works__head p, .work figcaption, .card-note__list, .card-note__note, .trust__facts span, .trust__hint,
-    .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot { font-size: .95rem; }
-    .v-label, .vz__step, .close__meta b, .price__rows .sum small { font-size: .9rem; }
-  }
-
-  /* ---- без анимаций (Windows «Показывать анимацию» выкл., iOS «Уменьшение движения»):
-     движок показывает все шаги сразу – ставим их столбиком, а не друг на друга ---- */
-  @media (prefers-reduced-motion: reduce) {
-    #process { height: auto; }
-    #process [data-v-stage] { position: relative; height: auto; min-height: 100svh; }
-    .vz { height: auto; row-gap: var(--v-6); }
-    .vz__rep { gap: var(--v-6); }
-    .vz__rep > div { grid-area: auto; }
-    .timer { --p: 1 !important; } /* таймер на финише */
-  }
-
-  /* ---- тема: тёплый крем и ягода, светлая ---------------------------------------- */
-  .v-page {
-    --v-canvas: #f6f1ec; --v-surface: #ffffff;
-    --v-ink: #2b2126; --v-ink-soft: #6b5f63;           /* 5,4:1 на холсте */
-    --v-accent: #9b2d55; --v-accent-ink: #ffffff;      /* 6,4:1 акцент на холсте, 7,2:1 текст на кнопке */
-    --v-font-display: "Playfair Display", "Times New Roman", serif;
-    --v-font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
-    --v-shadow-color: 70 45 55;
-    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .07), 0 8px 22px rgb(var(--v-shadow-color) / .09);
-    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .09), 0 22px 54px rgb(var(--v-shadow-color) / .14);
-    --v-edge: inset 0 1px 0 rgb(255 255 255 / .85);
-    --v-radius: 10px;
-    --v-section: clamp(3.5rem, 8vw, 7rem);
-    --v-display-weight: 700;
-    --v-track-tight: -0.015em;
-    --canvas-rgb: 246 241 236; --surface-rgb: 255 255 255; --accent-rgb: 155 45 85;
-    --page-bg: #f6f1ec; --mark-radius: 50%;
-    --hero-pos: 50% 46%; --hero-pos-m: 52% 50%;
-    --timer-max: 60;
-    --trust-bg: #241a1f; --trust-ink: #f6f1ec; --trust-soft: #c4b6bb; --trust-accent: #f2b8c6; --trust-hair: rgb(246 241 236 / .16);
-  }
-  .hero__copy .v-display { font-size: clamp(2.3rem, 1rem + 3vw, 4rem); }
-  .bar__mark i { width: .58em; height: .58em; border-radius: 60% 40% 55% 45% / 55% 45% 60% 40%; } /* пятно румянца */
-
-  /* подпись разработчика в подвале: «Создан в «Веб-Ателье»» – одинаковая на всех сайтах, не менять */
-  .foot { align-items: center; }
-  .foot__demo { flex-basis: 100%; }
-  .foot__made { display: inline-block; white-space: nowrap; font-style: italic; font-size: var(--v-t-sm); line-height: 1.4; color: var(--v-ink-soft); padding: .4em 0; }
-  .foot__made a { display: inline; margin: 0 0 0 .3em; color: inherit; text-decoration: none; font-family: Calibri, "Carlito", sans-serif; font-weight: 700; font-style: italic; font-size: 1.12em; }
-  .foot__made a:hover { color: var(--v-ink); text-decoration: underline; text-underline-offset: .18em; }
-  .foot__made img { display: inline-block; width: 40px; height: 52px; max-width: none; margin-left: .35em; vertical-align: -7px; }
-  @media (max-width: 860px) { .foot__made { font-size: 1rem; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="v-page">
-  <span data-v-progress></span>
-  <div class="v-grain" aria-hidden="true"></div>
 
-  <header class="bar">
-    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Румянец</a>
-    <nav class="bar__right" aria-label="Быстрые ссылки">
-      <a class="bar__tel" href="tel:+79000000000">+7 (900) 000-00-00</a>
-      <a class="v-btn" href="#zapis" rel="noopener">Записаться онлайн</a>
-    </nav>
-  </header>
+<!-- иконки соцсетей -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-vk" viewBox="0 0 100 100"><path d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50ZM25 34c.406 19.488 10.15 31.2 27.233 31.2h.968V54.05c6.278.625 11.024 5.216 12.93 11.15H75c-2.436-8.87-8.838-13.773-12.836-15.647C66.162 47.242 71.783 41.62 73.126 34h-8.058c-1.749 6.184-6.932 11.805-11.867 12.336V34h-8.057v21.611C40.147 54.362 33.838 48.304 33.556 34H25Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 100 100"><path d="M50 100C77.6142 100 100 77.6142 100 50C100 22.3858 77.6142 0 50 0C22.3858 0 0 22.3858 0 50C0 77.6142 22.3858 100 50 100ZM25 39.3918C25 31.4558 31.4566 25 39.3918 25H60.6082C68.5442 25 75 31.4566 75 39.3918V60.8028C75 68.738 68.5442 75.1946 60.6082 75.1946H39.3918C31.4558 75.1946 25 68.738 25 60.8028V39.3918ZM36.9883 50.0054C36.9883 42.8847 42.8438 37.0922 50.0397 37.0922C57.2356 37.0922 63.0911 42.8847 63.0911 50.0054C63.0911 57.1252 57.2356 62.9177 50.0397 62.9177C42.843 62.9177 36.9883 57.1252 36.9883 50.0054ZM41.7422 50.0054C41.7422 54.5033 45.4641 58.1638 50.0397 58.1638C54.6153 58.1638 58.3372 54.5041 58.3372 50.0054C58.3372 45.5066 54.6145 41.8469 50.0397 41.8469C45.4641 41.8469 41.7422 45.5066 41.7422 50.0054ZM63.3248 39.6355C65.0208 39.6355 66.3956 38.2606 66.3956 36.5646C66.3956 34.8687 65.0208 33.4938 63.3248 33.4938C61.6288 33.4938 60.2539 34.8687 60.2539 36.5646C60.2539 38.2606 61.6288 39.6355 63.3248 39.6355Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 100 100"><path d="M50 100C77.6142 100 100 77.6142 100 50C100 22.3858 77.6142 0 50 0C22.3858 0 0 22.3858 0 50C0 77.6142 22.3858 100 50 100ZM69.7626 28.9928C64.6172 23.841 57.7739 21.0027 50.4832 21C35.4616 21 23.2346 33.2252 23.2292 48.2522C23.2274 53.0557 24.4823 57.7446 26.8668 61.8769L23 76L37.4477 72.2105C41.4282 74.3822 45.9107 75.5262 50.4714 75.528H50.4823C65.5029 75.528 77.7299 63.301 77.7363 48.2749C77.7408 40.9915 74.9089 34.1446 69.7626 28.9928ZM62.9086 53.9588C62.2274 53.6178 58.8799 51.9708 58.2551 51.7435C57.6313 51.5161 57.1766 51.4024 56.7228 52.0845C56.269 52.7666 54.964 54.2998 54.5666 54.7545C54.1692 55.2092 53.7718 55.2656 53.0915 54.9246C52.9802 54.8688 52.8283 54.803 52.6409 54.7217C51.6819 54.3057 49.7905 53.4855 47.6151 51.5443C45.5907 49.7382 44.2239 47.5084 43.8265 46.8272C43.4291 46.1452 43.7837 45.7769 44.1248 45.4376C44.3292 45.2338 44.564 44.9478 44.7987 44.662C44.9157 44.5194 45.0328 44.3768 45.146 44.2445C45.4345 43.9075 45.56 43.6516 45.7302 43.3049C45.7607 43.2427 45.7926 43.1776 45.8272 43.1087C46.0545 42.654 45.9409 42.2565 45.7708 41.9155C45.6572 41.6877 45.0118 40.1167 44.4265 38.6923C44.1355 37.984 43.8594 37.3119 43.671 36.8592C43.1828 35.687 42.6883 35.69 42.2913 35.6924C42.2386 35.6928 42.1876 35.6931 42.1386 35.6906C41.7421 35.6706 41.2874 35.667 40.8336 35.667C40.3798 35.667 39.6423 35.837 39.0175 36.5191C38.9773 36.5631 38.9323 36.6111 38.8834 36.6633C38.1738 37.4209 36.634 39.0648 36.634 42.2002C36.634 45.544 39.062 48.7748 39.4124 49.2411L39.415 49.2444C39.4371 49.274 39.4767 49.3309 39.5333 49.4121C40.3462 50.5782 44.6615 56.7691 51.0481 59.5271C52.6732 60.2291 53.9409 60.6475 54.9303 60.9612C56.5618 61.4796 58.046 61.4068 59.22 61.2313C60.5286 61.0358 63.2487 59.5844 63.8161 57.9938C64.3836 56.4033 64.3836 55.0392 64.2136 54.7554C64.0764 54.5258 63.7545 54.3701 63.2776 54.1395C63.1633 54.0843 63.0401 54.0247 62.9086 53.9588Z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 100 100"><path d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50Zm21.977-68.056c.386-4.38-4.24-2.576-4.24-2.576-3.415 1.414-6.937 2.85-10.497 4.302-11.04 4.503-22.444 9.155-32.159 13.734-5.268 1.932-2.184 3.864-2.184 3.864l8.351 2.577c3.855 1.16 5.91-.129 5.91-.129l17.988-12.238c6.424-4.38 4.882-.773 3.34.773l-13.49 12.882c-2.056 1.804-1.028 3.35-.129 4.123 2.55 2.249 8.82 6.364 11.557 8.16.712.467 1.185.778 1.292.858.642.515 4.111 2.834 6.424 2.319 2.313-.516 2.57-3.479 2.57-3.479l3.083-20.226c.462-3.511.993-6.886 1.417-9.582.4-2.546.705-4.485.767-5.362Z"/></symbol>
+</svg>
 
-  <main>
+<header class="hdr" id="top">
+  <a class="logo" href="#top" aria-label="Румянец — на главную">
+    <span class="logo__script">Румянец</span>
+    <span class="logo__sub">салон красоты</span>
+  </a>
 
-    <!-- 1 · УЗНАВАНИЕ: интерьер салона, обещание по цене и времени -->
-    <section id="top" class="hero--left" data-v-act="pin" data-v-span="2" data-span-m="1.6" data-v-drift="#f6f1ec" aria-label="Салон красоты Румянец">
-      <div data-v-stage>
-        <div class="v-layer hero__back" data-v-parallax="-0.5">
-          <picture>
-            <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
-            <img src="assets/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
-          </picture>
-        </div>
-        <div class="hero__scrim" aria-hidden="true"></div>
-        <div class="hero__floor" aria-hidden="true"></div>
-        <div class="v-layer" data-v-parallax="-0.2">
-          <p class="hero__seal"><b>14</b><span>дней<br>гарантия</span></p>
-        </div>
-
-        <div class="v-copy hero__copy" data-v-cue="0 0.86 0 0.12">
-          <span class="v-label hero__label">Салон красоты · волосы, ногти, брови, лицо</span>
-          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Красота без сюрпризов: цена известна до записи</h1>
-          <p class="v-lede">Запись на удобное время, а не «когда освободится кресло». Прайс открыт заранее – на приёме вы платите ровно столько, сколько названо.</p>
-          <div class="hero__cta">
-            <a class="v-btn" href="#zapis" rel="noopener">Записаться онлайн</a>
-            <a class="hero__tel" href="tel:+79000000000">или позвоните <b>+7 (900) 000-00-00</b></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2 · ЦЕНА БЕЗДЕЙСТВИЯ и ПОВОРОТ -->
-    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#efe8e1" id="poka" aria-label="Что разочаровывает в салоне">
-      <div class="v-wrap">
-        <div class="poka__head" data-v-in data-v-stagger="70">
-          <h2 class="v-display v-display--lg">Почему из салона выходят разочарованными</h2>
-          <p class="v-body v-soft">Салон разочаровывает не макияжем, а мелочами: опозданием, непонятным чеком и покрытием, которое отошло на четвёртый день.</p>
-        </div>
-        <ul class="poka__rows" data-v-in data-v-stagger="90">
-          <li><h3>Запись на 15:00, кресло – в 15:40</h3><p>Мастер затянул прошлый визит, предупредить не успел, а вы опаздываете на работу. Скидку не предложили, извинения в чате не написали.</p></li>
-          <li><h3>В чеке на 800 ₽ больше</h3><p>Назвали 1 500 ₽, а при оплате добавилось «за покрытие, за уход и за снятие». Прайс на стене оказался другим, чем на сайте.</p></li>
-          <li><h3>Покрытие отошло на 4-й день</h3><p>Мастер объясняет, что «ногти сняли сами» или «вода была горячей». Гарантии нет, переделывать отказываются – и вы идёте в другой салон.</p></li>
+  <nav aria-label="Главное меню">
+    <ul class="menu">
+      <li class="menu__item menu__item--sub">
+        <a href="#uslugi">Услуги и цены</a>
+        <ul class="menu__sub">
+          <li><a href="#srv-nails">Маникюр и педикюр</a></li>
+          <li><a href="#srv-hair">Окрашивание и стрижка</a></li>
+          <li><a href="#srv-brows">Брови и ресницы</a></li>
+          <li><a href="#srv-face">Уход за лицом</a></li>
         </ul>
-        <div class="turn" data-v-in data-v-in-self>
-          <span class="v-label">Поэтому</span>
-          <p class="turn__text">Время приёма подтверждаем письменно, прайс один для всех и без доплат, а на покрытие и окрашивание даём 14 дней: отошло – переделываем бесплатно.</p>
-        </div>
-      </div>
-    </section>
+      </li>
+      <li class="menu__item"><a href="#pochemu">О нас</a></li>
+      <li class="menu__item"><a href="#nayti">Как нас найти</a></li>
+      <li class="menu__item"><a href="#kontakty">Контакты</a></li>
+    </ul>
+  </nav>
 
-    <!-- 3 · ПОВОРОТ: как проходит визит (фирменный ход 1, таймер в минутах) -->
-    <section data-v-act="pin" data-v-span="2.4" data-span-m="2.2" data-v-drift="#f6f1ec" id="process" aria-label="Как проходит визит">
-      <div data-v-stage>
-        <div class="vz">
-          <div class="vz__head" data-v-cue="0 1 0 0" data-v-rise="0">
-            <span class="v-label">Как проходит визит</span>
-            <h2 class="v-display v-display--md">От входа до выхода – 60 минут</h2>
-          </div>
+  <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
 
-          <div class="vz__rep">
-            <div data-v-cue="0 0.26 0 0.05">
-              <span class="vz__step">1 · Запись <i>1 минута</i></span>
-              <h3>Выбираете время в чате</h3>
-              <p>Пишете в WhatsApp или оставляете заявку на сайте. <b>Отвечаем за 15 минут</b> и подтверждаем время письменно – его видно в чате.</p>
-            </div>
-            <div data-v-cue="0.27 0.51 0.05 0.05">
-              <span class="vz__step">2 · Встреча <i>5 минут</i></span>
-              <h3>Смотрим и называем цену</h3>
-              <p>Мастер оценивает длину и состояние, <b>считает стоимость до начала</b>. Если работа выходит за прайс – вы узнаете об этом здесь, а не у кассы.</p>
-            </div>
-            <div data-v-cue="0.52 0.76 0.05 0.05">
-              <span class="vz__step">3 · Работа мастера <i>40 минут</i></span>
-              <h3>Один мастер от входа до выхода</h3>
-              <p>Пакет с инструментом вскрываем при вас. <b>Время не растягивается «на уход»</b> – услуга идёт по чек-листу и заканчивается вовремя.</p>
-            </div>
-            <div data-v-cue="0.77 1 0.05 0">
-              <span class="vz__step">4 · Финал <i>55–60 минут</i></span>
-              <h3>Фото, чек и памятка</h3>
-              <p>Показываем результат в зеркале и на фото, <b>выдаём чек с одной строкой услуги</b> и памятку по уходу на 14 дней.</p>
-            </div>
-          </div>
-
-          <figure class="vz__fig">
-            <div class="vz__photo" data-v-parallax="-0.15"><img src="assets/process.webp" alt="Мастер делает укладку: фен и круглая щётка в руках" width="1600" height="1200" loading="lazy" decoding="async"></div>
-            <div class="timer" aria-hidden="true"><div class="timer__in"><span class="timer__num"></span><span class="timer__unit">минут</span></div></div>
-            <figcaption class="vz__legend">Счётчик минут идёт, пока вы листаете</figcaption>
-          </figure>
-
-          <div class="vz__after" data-v-cue="0.78 1 0.06 0">
-            <a class="v-btn" href="#zapis" rel="noopener">Записаться онлайн</a>
-            <span class="vz__hint">Опоздали мы – скидка 10 %. Переносите вы – без потери предоплаты.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 · ВЫБОР: цены -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#efe8e1" id="ceny" aria-label="Цены">
-      <div class="v-wrap price">
-        <div class="price__head" data-v-in data-v-in-self>
-          <h2 class="v-display v-display--lg">Цены – те же, что в прайсе</h2>
-          <p class="v-body">Стоимость и длительность указаны для работы мастера. Доплат за «уход» и «покрытие» сверху нет.</p>
-          <figure class="price__fig"><img src="assets/price.webp" alt="Стеллаж с флаконами для ногтей в салоне" width="900" height="1200" loading="lazy" decoding="async"></figure>
-        </div>
-        <div data-v-in data-v-stagger="80">
-          <ul class="price__rows">
-            <li>
-              <h3>Маникюр с покрытием</h3>
-              <p>Снятие, уход за кутикулой, база и гель-лак. Сушка в лампе входит в цену.</p>
-              <span class="sum v-nums">от 2 800 ₽<small>1 ч 40 мин</small></span>
-            </li>
-            <li>
-              <h3>Окрашивание в один тон</h3>
-              <p>Корни и длина, уход после процедуры. Упаковку красителя называем до начала.</p>
-              <span class="sum v-nums">от 4 500 ₽<small>2 ч 30 мин</small></span>
-            </li>
-            <li>
-              <h3>Коррекция и окрашивание бровей</h3>
-              <p>Замер формы, коррекция пинцетом, окрашивание. Форму записываем, чтобы повторить.</p>
-              <span class="sum v-nums">1 700 ₽<small>40 мин</small></span>
-            </li>
-            <li>
-              <h3>Чистка лица</h3>
-              <p>Ультразвуковая чистка, маска и уход. Курс из четырёх процедур – со скидкой 15 %.</p>
-              <span class="sum v-nums">от 2 800 ₽<small>1 ч 15 мин</small></span>
-            </li>
-          </ul>
-          <ul class="price__terms">
-            <li><b>Запись</b><span>Подтверждаем время письменно. Опоздали мы – скидка 10 %, переносите вы – без потери предоплаты.</span></li>
-            <li><b>Оплата</b><span>Карта, наличные, СБП. Чек с одной строкой услуги – без «доплат за уход».</span></li>
-            <li><b>Если отошло</b><span>14 дней на покрытие и окрашивание. Отошло не по вашей вине – переделываем бесплатно.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5 · ДОКАЗАТЕЛЬСТВО: лента услуг (фирменный ход 2) -->
-    <section data-v-act="pan" data-v-span="2" data-v-drift="#f6f1ec" id="uslugi" aria-label="Услуги">
-      <div data-v-stage>
-        <div class="works">
-          <div class="works__head">
-            <div>
-              <span class="v-label">Услуги</span>
-              <h2 class="v-display v-display--md">Что делаем в салоне</h2>
-            </div>
-            <p>Фото из стоковой библиотеки для примера. На боевом сайте здесь работы ваших мастеров.</p>
-          </div>
-          <div class="works__track" data-v-pan="0.04">
-            <figure class="work"><div class="work__img"><img src="assets/w1.webp" alt="Руки с аккуратным маникюром нюдового оттенка" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>Маникюр с покрытием</b><span>от 2 800 ₽</span></figcaption></figure>
-            <figure class="work"><div class="work__img"><img src="assets/w2.webp" alt="Волосы после окрашивания: мягкие светлые волны" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>Окрашивание и укладка</b><span>от 4 500 ₽</span></figcaption></figure>
-            <figure class="work"><div class="work__img"><img src="assets/w3.webp" alt="Коррекция бровей пинцетом" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>Коррекция бровей</b><span>1 700 ₽</span></figcaption></figure>
-            <figure class="work"><div class="work__img"><img src="assets/w4.webp" alt="Уход за лицом: массаж в салоне" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>Чистка лица</b><span>от 2 800 ₽</span></figcaption></figure>
-            <figure class="work"><div class="work__img"><img src="assets/w5.webp" alt="Ресницы после ламинирования и макияж глаз" width="900" height="1200" loading="lazy" decoding="async"></div><figcaption><b>Ламинирование ресниц</b><span>2 600 ₽</span></figcaption></figure>
-            <figure class="work work--note">
-              <div class="card-note">
-                <p class="card-note__title">Пример чека: три услуги за визит</p>
-                <ul class="card-note__list">
-                  <li><span>Маникюр с покрытием</span><b>2 800 ₽</b></li>
-                  <li><span>Стрижка с укладкой</span><b>2 400 ₽</b></li>
-                  <li><span>Коррекция бровей</span><b>1 700 ₽</b></li>
-                </ul>
-                <p class="card-note__note">Сумма чека совпадает с прайсом. Доплат за уход и покрытие нет.</p>
-              </div>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6 · ДОВЕРИЕ: тёмный блок с цифрами -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#efe8e1" id="garantiya" aria-label="Гарантии">
-      <div class="v-wrap">
-        <div class="trust">
-          <figure class="trust__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.46">
-            <img src="assets/trust.webp" alt="Инструменты мастера: ножницы, пинцет и кисть на светлом фоне" width="900" height="1200" loading="lazy" decoding="async">
-          </figure>
-          <div data-v-in data-v-stagger="70">
-            <span class="v-label">Гарантии</span>
-            <h2 class="v-display v-display--md">Что можно проверить при себе</h2>
-            <ul class="trust__facts">
-              <li><strong>14 дней</strong><span><b>Гарантия на покрытие и окрашивание</b>. Отошло или выцвело не по вашей вине – переделываем бесплатно, без спора.</span></li>
-              <li><strong>0 ₽</strong><span><b>Доплат на приёме</b>. Цена из прайса фиксируется в чеке, а «ещё 600 за уход» у нас не бывает.</span></li>
-              <li><strong>1 пакет</strong><span><b>Инструмент вскрываем при вас</b>: ультразвук, сухожар, автоклав. Пакет открываем, когда вы уже сели в кресло.</span></li>
-              <li><strong>10 минут</strong><span><b>Опоздание – скидка 10 %</b>. Ждёте дольше десяти минут – скидка на услугу, об этом говорит чек, а не мастер на слово.</span></li>
-            </ul>
-            <p class="trust__hint">Прайс, чек и пакет с инструментом – всё это можно проверить прямо на приёме.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7 · ДОВЕРИЕ: отзывы (демо) -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f6f1ec" id="otzyvy" aria-label="Отзывы">
-      <div class="v-wrap reviews">
-        <div class="reviews__head" data-v-in data-v-stagger="60">
-          <h2 class="v-display v-display--md">Что пишут на Яндекс.Картах</h2>
-          <div class="reviews__rating">
-            <span class="reviews__num v-nums">4.9</span>
-            <span class="reviews__stars" style="--r: 4.9" role="img" aria-label="рейтинг 4.9 из 5"></span>
-            <span class="v-soft">156 отзывов</span>
-            <a href="#otzyvy" target="_blank" rel="noopener">Читать все отзывы</a>
-          </div>
-        </div>
-        <ul class="reviews__list" data-v-in data-v-stagger="90">
-          <li class="reviews__item reviews__item--big">
-            <p class="reviews__text">«Пришла на маникюр в 10:00, к 11:40 уже с покрытием. В чеке та же сумма, что в прайсе, – до рубля.»</p>
-            <p class="reviews__meta"><b>Кристина В.</b> · май 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«Окрашивание: мастер сразу сказал, что уйдёт две упаковки краски и два часа, и назвал итог до начала.»</p>
-            <p class="reviews__meta"><b>Алина С.</b> · апрель 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«Брови сделали хорошо, но пришлось ждать 15 минут – мастер задержался. Потом скидку дали.»</p>
-            <p class="reviews__meta"><b>Марина Л.</b> · март 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 4" role="img" aria-label="оценка 4 из 5"></span></p>
-          </li>
+<!-- мобильное меню -->
+<div class="overlay" id="overlay"></div>
+<aside class="mnav" id="mnav" aria-label="Мобильное меню">
+  <button class="mnav__close" id="mnav-close" type="button" aria-label="Закрыть меню">×</button>
+  <nav>
+    <ul class="mnav__list">
+      <li><a href="#uslugi">Услуги и цены</a>
+        <ul class="mnav__sub">
+          <li><a href="#srv-nails">Маникюр и педикюр</a></li>
+          <li><a href="#srv-hair">Окрашивание и стрижка</a></li>
+          <li><a href="#srv-brows">Брови и ресницы</a></li>
+          <li><a href="#srv-face">Уход за лицом</a></li>
         </ul>
-        <p class="reviews__fact" data-v-in data-v-in-self>Отзывы в этом демо условные. На боевом сайте сюда идут настоящие отзывы с карточки на Картах, без правок.</p>
-      </div>
-    </section>
+      </li>
+      <li><a href="#pochemu">О нас</a></li>
+      <li><a href="#nayti">Как нас найти</a></li>
+      <li><a href="#kontakty">Контакты</a></li>
+    </ul>
+  </nav>
+  <p class="mnav__tag">С заботой о вашей красоте</p>
+  <ul class="mnav__soc">
+    <li><a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 100 100"><use href="#i-vk"/></svg></a></li>
+    <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 100 100"><use href="#i-ig"/></svg></a></li>
+    <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 100 100"><use href="#i-wa"/></svg></a></li>
+    <li><a href="#" aria-label="Telegram"><svg viewBox="0 0 100 100"><use href="#i-tg"/></svg></a></li>
+  </ul>
+</aside>
 
-    <!-- 8 · ДЕЙСТВИЕ: запись -->
-    <section data-v-act="flow" data-v-drift="#f6f1ec" id="zapis" aria-label="Записаться онлайн">
-      <div class="close" data-v-spotlight>
-        <div class="close__inner">
-          <div data-v-in data-v-stagger="80">
-            <h2 class="v-display v-display--lg">Запись занимает минуту</h2>
-            <p class="v-lede">Напишите в чат или оставьте заявку: подтвердим время в течение 15 минут и напомним за час до визита.</p>
-            <div class="close__cta">
-              <a class="v-btn" href="#zapis" rel="noopener" data-v-magnet="0.22" data-v-rise="0">Записаться онлайн</a>
-              <a class="close__tel" href="tel:+79000000000">+7 (900) 000-00-00</a>
-            </div>
-            <p class="close__hint">Не знаете, что выбрать – опишите задачу: мастер назовёт услугу и цену до записи.</p>
-          </div>
-          <div class="close__meta" data-v-in data-v-stagger="60">
-            <span><b>Часы</b>пн–вс 9:00–21:00</span>
-            <span><b>Адрес</b>ул. Тихая, 12, отдельный вход</span>
-            <span><b>Онлайн</b>запись 24/7, подтверждение за 15 минут</span>
-          </div>
+<main>
+
+  <!-- 1 · слайдер-обложка -->
+  <section class="hero" aria-label="Фотографии салона">
+    <div class="hero__slides">
+      <figure class="hero__slide is-active">
+        <picture>
+          <source media="(max-width: 900px)" srcset="assets/hero-m.webp">
+          <img src="assets/hero.webp" alt="Гости салона красоты Румянец" width="1920" height="1080" fetchpriority="high">
+        </picture>
+      </figure>
+      <figure class="hero__slide"><img src="assets/w1.webp" alt="Маникюр с покрытием" width="900" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="hero__slide"><img src="assets/w2.webp" alt="Окрашивание и укладка" width="900" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="hero__slide"><img src="assets/process.webp" alt="Работа мастера в салоне" width="1600" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="hero__slide"><img src="assets/w3.webp" alt="Коррекция бровей" width="900" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="hero__slide"><img src="assets/w4.webp" alt="Уход за лицом" width="900" height="1200" loading="lazy" decoding="async"></figure>
+      <figure class="hero__slide"><img src="assets/w5.webp" alt="Ламинирование ресниц" width="900" height="1200" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- 2 · печатающаяся строка и запись -->
+  <section class="cover">
+    <h1 class="cover__typed"><span id="typed">Салон красоты «Румянец» — это место, в котором рады каждому гостю.</span><span class="caret" aria-hidden="true"></span></h1>
+    <a class="btn" href="tel:+79000000000">Записаться онлайн</a>
+  </section>
+
+  <!-- 3 · фото-полоса -->
+  <div class="band" role="presentation"></div>
+
+  <!-- 4 · почему выбирают нас -->
+  <section class="why" id="pochemu">
+    <div class="container">
+      <div class="why__head">
+        <h2>Почему выбирают нас?</h2>
+        <p class="why__sub">Мы создали салон красоты, услугами которого пользуемся сами</p>
+      </div>
+      <div class="why__list">
+        <article>
+          <h3>Качество</h3>
+          <p>Работаем сертифицированными материалами и обновляем их по регламенту. Покрытие держится без сколов, окрашивание ложится ровно. Если что-то пойдёт не так — переделаем бесплатно в течение 14 дней.</p>
+        </article>
+        <article>
+          <h3>Команда</h3>
+          <p>Мастера проходят обучение и повышают квалификацию каждый год. Каждый ведёт свою базу гостей и помнит ваши предпочтения: форму бровей, оттенок и даже то, как вы любите кофе.</p>
+        </article>
+        <article>
+          <h3>Безопасность</h3>
+          <p>Одноразовые пилки и пробники, стерилизация инструментов в сухожаровом шкафу, обработка рабочих поверхностей после каждого гостя. Пакет с инструментом вскрываем при вас.</p>
+        </article>
+        <article>
+          <h3>Сервис</h3>
+          <p>Встречаем с кофе и книгой, не спешим и не перебиваем. Если вы опоздали — просто подождём удобного момента, а если опоздаем мы — получите скидку 10 % на услугу.</p>
+        </article>
+        <article>
+          <h3>Онлайн-запись 24/7</h3>
+          <p>Выбирайте мастера, услугу и время в любое время суток. Напомним за час до визита, а если планы изменятся — перенесём запись в два касания, без звонков и ожидания на линии.</p>
+        </article>
+        <article>
+          <h3>Система лояльности</h3>
+          <p>Копите бонусы с каждого визита и с визитов друзей по вашей рекомендации. Бонусами можно оплатить до 50 % следующей услуги, а также первыми узнавать об акциях студии.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · услуги с ценами -->
+  <section class="services" id="uslugi">
+    <div class="container">
+      <h2 class="services__title">Услуги</h2>
+
+      <article class="srv" id="srv-nails">
+        <div class="srv__text">
+          <h3>Маникюр и педикюр</h3>
+          <ul class="srv__prices">
+            <li>Маникюр: от 1 900 ₽</li>
+            <li>Маникюр с покрытием: от 2 800 ₽</li>
+            <li>Педикюр: от 2 600 ₽</li>
+            <li>Педикюр с покрытием: от 3 400 ₽</li>
+          </ul>
+          <a class="btn btn--dark" href="tel:+79000000000">Все цены</a>
         </div>
-        <footer class="foot">
-          <span>Салон красоты «Румянец»</span>
-          <span class="foot__made">Создан в <a href="https://web-atelie.ru/" target="_blank" rel="noopener">«Веб-Ателье»</a><img src="assets/web-atelie.png" alt="" width="40" height="52" loading="lazy" decoding="async"></span>
-          <span class="foot__demo">Демо-концепт лендинга салона красоты. Название, контакты, цены и отзывы условные, фото – из стоковой библиотеки.</span>
-        </footer>
+        <div class="srv__photo srv__photo--arch">
+          <img src="assets/w1.webp" alt="Маникюр с покрытием нюдового оттенка" width="900" height="1200" loading="lazy" decoding="async">
+        </div>
+      </article>
+
+      <article class="srv srv--flip" id="srv-hair">
+        <div class="srv__text">
+          <h3>Окрашивание и стрижка</h3>
+          <ul class="srv__prices">
+            <li>Стрижка с укладкой: от 2 400 ₽</li>
+            <li>Окрашивание в один тон: от 4 500 ₽</li>
+            <li>Окрашивание в два тона: от 5 900 ₽</li>
+            <li>Уход после окрашивания: включён</li>
+          </ul>
+          <a class="btn btn--dark" href="tel:+79000000000">Все цены</a>
+        </div>
+        <div class="srv__photo">
+          <img src="assets/w2.webp" alt="Волосы после окрашивания: мягкие светлые волны" width="900" height="1200" loading="lazy" decoding="async">
+        </div>
+      </article>
+
+      <article class="srv" id="srv-brows">
+        <div class="srv__text">
+          <h3>Брови и ресницы</h3>
+          <ul class="srv__prices">
+            <li>Коррекция бровей: 1 700 ₽</li>
+            <li>Окрашивание бровей: 900 ₽</li>
+            <li>Ламинирование ресниц: 2 600 ₽</li>
+            <li>Наращивание ресниц: от 3 500 ₽</li>
+          </ul>
+          <a class="btn btn--dark" href="tel:+79000000000">Все цены</a>
+        </div>
+        <div class="srv__photo">
+          <img src="assets/w3.webp" alt="Коррекция бровей пинцетом" width="900" height="1200" loading="lazy" decoding="async">
+        </div>
+      </article>
+
+      <article class="srv srv--flip" id="srv-face">
+        <div class="srv__text">
+          <h3>Уход за лицом</h3>
+          <ul class="srv__prices">
+            <li>Ультразвуковая чистка: от 2 800 ₽</li>
+            <li>Пилинг: от 3 200 ₽</li>
+            <li>Массаж лица: 1 900 ₽</li>
+            <li>Маска по типу кожи: включена</li>
+          </ul>
+          <a class="btn btn--dark" href="tel:+79000000000">Все цены</a>
+        </div>
+        <div class="srv__photo">
+          <img src="assets/w4.webp" alt="Уход за лицом: массаж в салоне" width="900" height="1200" loading="lazy" decoding="async">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 6 · как нас найти (без карты) -->
+  <section class="find" id="nayti">
+    <div class="container">
+      <h2>Как нас найти</h2>
+      <p class="find__addr">ул. Тихая, 12, отдельный вход<br>пр. Садовый, 4, отдельный вход</p>
+
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq1">Как записаться?<span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__body" id="faq1" hidden>Позвоните по номеру +7 (900) 000-00-00 или оставьте заявку — подтвердим время в течение 15 минут. Онлайн-запись работает круглосуточно.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq2">Сколько ждать записи?<span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__body" id="faq2" hidden>Обычно свободное время есть уже на следующий день. Срочный визит стараемся подобрать в тот же день — спросите при звонке, мы подстроимся.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq3">Есть ли парковка?<span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__body" id="faq3" hidden>Да, рядом со студией есть городская парковка, а для гостей — два бесплатных места во дворе. Подробности подскажем при подтверждении записи.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq4">Нужна ли предоплата?<span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__body" id="faq4" hidden>Нет, предоплата не нужна. Если планы меняются — просто сообщите заранее, и мы перенесём запись без каких-либо потерь.</div>
+        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </main>
-</div>
+  <!-- 7 · финальная запись -->
+  <section class="cta" id="zapis">
+    <a class="btn btn--lg" href="tel:+79000000000">Записаться онлайн</a>
+  </section>
 
-<script src="vibe.js"></script>
-<script>
-  // На телефоне пины короче: data-v-span из CSS не поменять, правим атрибут до монтирования.
-  if (window.matchMedia('(max-width: 860px)').matches) {
-    document.querySelectorAll('[data-span-m]').forEach(function (s) { s.setAttribute('data-v-span', s.getAttribute('data-span-m')); });
-  }
-  Vibe.mount(document.querySelector('.v-page'));
+</main>
 
-  // Шапка: подложка после 40 px прокрутки, чтобы текст секций не просвечивал.
-  (function () {
-    var bar = document.querySelector('.bar'), on = null;
-    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
-    window.addEventListener('scroll', tick, { passive: true }); tick();
-  })();
-</script></body>
+<footer class="foot" id="kontakty">
+  <div class="container">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="logo logo--foot" href="#top">
+          <span class="logo__script">Румянец</span>
+          <span class="logo__sub">салон красоты</span>
+        </a>
+        <ul class="foot__soc">
+          <li><a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 100 100"><use href="#i-vk"/></svg></a></li>
+          <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 100 100"><use href="#i-ig"/></svg></a></li>
+          <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 100 100"><use href="#i-wa"/></svg></a></li>
+          <li><a href="#" aria-label="Telegram"><svg viewBox="0 0 100 100"><use href="#i-tg"/></svg></a></li>
+        </ul>
+        <p class="foot__copy">© 2026 Румянец</p>
+      </div>
+      <div class="foot__contacts">
+        <h3>Контакты</h3>
+        <p><a href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+        <p><a href="mailto:hello@rumyanec.example">hello@rumyanec.example</a></p>
+        <p>пн–вс 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="foot__bottom">
+      <span class="foot__made">Создан в <a href="https://web-atelie.ru/" target="_blank" rel="noopener">«Веб-Ателье»</a><img src="assets/web-atelie.png" alt="" width="34" height="44" loading="lazy" decoding="async"></span>
+      <p class="foot__demo">Демо-концепт лендинга салона красоты. Название, контакты, цены и отзывы условные, фото — из стоковой библиотеки.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="float-btn" href="#zapis">Записаться</a>
+
+<script src="script.js"></script>
+</body>
 </html>
